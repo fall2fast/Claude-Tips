@@ -100,6 +100,11 @@ Ask for reusable templates:
 - Accepting code I don't understand
 - Skipping the "why" behind solutions
 
+### Double-Check Important Details
+When working on something specific to you (usernames, file paths, project names), make sure Claude has the details right! A simple typo can cause confusion or errors.
+
+**Example:** My GitHub username is `fall2fast` (with two L's) - if Claude gets it wrong, repository URLs won't work!
+
 ---
 
 *Keep updating this as I learn what works best!*
